@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complete Lab Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      padding: 20px;
+    }
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+    form {
+      max-width: 700px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+    }
+    fieldset {
+      border: 1px solid #ccc;
+      margin-bottom: 20px;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    legend {
+      font-weight: bold;
+      color: #34495e;
+    }
+    label {
+      display: block;
+      margin: 8px 0 4px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 8px;
+    }
+    button {
+      background: #3498db;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Complete Lab Form</h2>
+  <form action="submit.html" method="post">
+    
+    <!-- Student Information -->
+    <fieldset>
+      <legend>Student Information</legend>
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="roll">Roll Number / ID:</label>
+      <input type="text" id="roll" name="roll" required>
+
+      <label for="course">Course:</label>
+      <select id="course" name="course" required>
+        <option value="">--Select Course--</option>
+        <option>B.Sc</option>
+        <option>M.Sc</option>
+        <option>B.Tech</option>
+        <option>M.Tech</option>
+        <option>Ph.D</option>
+      </select>
+
+      <label for="year">Year/Semester:</label>
+      <input type="text" id="year" name="year" placeholder="e.g., 2nd Year / 4th Sem">
+    </fieldset>
+
+    <!-- Experiment Details -->
+    <fieldset>
+      <legend>Experiment Details</legend>
+      <label for="exp">Experiment Title:</label>
+      <input type="text" id="exp" name="exp" required>
+
+      <label for="date">Date:</label>
+      <input type="date" id="date" name="date" required>
+
+      <label for="labtype">Lab Type:</label>
+      <select id="labtype" name="labtype">
+        <option value="">--Select Lab--</option>
+        <option>Chemistry Lab</option>
+        <option>Physics Lab</option>
+        <option>Biology Lab</option>
+        <option>Computer Lab</option>
+        <option>Electronics Lab</option>
+        <option>Mechanical Workshop</option>
+      </select>
+
+      <label for="objective">Objective:</label>
+      <textarea id="objective" name="objective" rows="3" placeholder="Write the aim of the experiment..."></textarea>
+
+      <label for="apparatus">Apparatus Used:</label>
+      <textarea id="apparatus" name="apparatus" rows="3"></textarea>
+
+      <label for="procedure">Procedure:</label>
+      <textarea id="procedure" name="procedure" rows="4"></textarea>
+
+      <label for="observations">Observations:</label>
+      <textarea id="observations" name="observations" rows="4"></textarea>
+
+      <label for="result">Result / Conclusion:</label>
+      <textarea id="result" name="result" rows="3"></textarea>
+    </fieldset>
+
+    <!-- Equipment Booking -->
+    <fieldset>
+      <legend>Lab Equipment Booking</legend>
+      <label>Select Equipment:</label>
+      <input type="checkbox" name="equipment" value="Microscope"> Microscope
+      <input type="checkbox" name="equipment" value="Spectrometer"> Spectrometer
+      <input type="checkbox" name="equipment" value="Centrifuge"> Centrifuge
+      <input type="checkbox" name="equipment" value="Oscilloscope"> Oscilloscope
+      <input type="checkbox" name="equipment" value="Computer"> Computer
+
+      <label for="time">Time Slot:</label>
+      <select id="time" name="time">
+        <option>Morning (9 AM - 12 PM)</option>
+        <option>Afternoon (1 PM - 4 PM)</option>
+        <option>Evening (4 PM - 7 PM)</option>
+      </select>
+    </fieldset>
+
+    <!-- Feedback -->
+    <fieldset>
+      <legend>Feedback</legend>
+      <label>How was your lab experience?</label>
+      <input type="radio" name="feedback" value="Excellent"> Excellent
+      <input type="radio" name="feedback" value="Good"> Good
+      <input type="radio" name="feedback" value="Average"> Average
+      <input type="radio" name="feedback" value="Poor"> Poor
+
+      <label for="suggestions">Suggestions for Improvement:</label>
+      <textarea id="suggestions" name="suggestions" rows="3"></textarea>
+    </fieldset>
+
+    <!-- Submit -->
+    <div style="text-align:center;">
+      <button type="submit">Submit Form</button>
+    </div>
+  </form>
+
+</body>
+</html>
